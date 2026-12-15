@@ -8,7 +8,6 @@
 import UIKit
 import NidThirdPartyLogin
 import KakaoSDKCommon
-import NMapsMap
 import NMapsGeometry
 
 @main
@@ -18,7 +17,6 @@ class AppDelegate: UIResponder, UIApplicationDelegate {
         
         setNaverLogin()
         setKakaoLogin()
-        setNaverMap()
         
         return true
     }
@@ -49,11 +47,5 @@ extension AppDelegate {
     func setKakaoLogin() {
         //KakaoSDK.initSDK(appKey: "5be589cc2deb0cbaf08105f0ada52f30")
         KakaoSDK.initSDK(appKey: "b4eb3fea0c7fbe33689c9458651ff344")
-    }
-}
-
-extension AppDelegate {
-    func setNaverMap() {
-        NMFAuthManager.shared().clientId = "d339gzg0n5"
     }
 }

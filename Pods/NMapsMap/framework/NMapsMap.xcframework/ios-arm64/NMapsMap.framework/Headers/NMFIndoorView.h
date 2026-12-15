@@ -30,4 +30,5 @@ NMF_EXPORT
                   WithLevelId:(NSString *)levelId;
 
 @end
+
 NS_ASSUME_NONNULL_END

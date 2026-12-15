@@ -6,7 +6,7 @@ target 'TravelMaker' do
   use_frameworks!
 
  pod 'NidThirdPartyLogin'
- pod 'NMapsMap'
+ pod 'NMapsMap', '3.23.0'
  pod 'ImageSlideshow', '~> 1.9.0'
  pod 'FloatingPanel'
 

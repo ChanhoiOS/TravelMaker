@@ -4,15 +4,15 @@ PODS:
     - ImageSlideshow/Core (= 1.9.2)
   - ImageSlideshow/Core (1.9.2)
   - NidThirdPartyLogin (5.0.1)
-  - NMapsGeometry (1.0.1)
-  - NMapsMap (3.17.0):
+  - NMapsGeometry (1.0.8)
+  - NMapsMap (3.23.0):
     - NMapsGeometry
 
 DEPENDENCIES:
   - FloatingPanel
   - ImageSlideshow (~> 1.9.0)
   - NidThirdPartyLogin
-  - NMapsMap
+  - NMapsMap (= 3.23.0)
 
 SPEC REPOS:
   trunk:
@@ -26,9 +26,9 @@ SPEC CHECKSUMS:
   FloatingPanel: f585be005983e66f8f4932f93ca46bf9f09dae3a
   ImageSlideshow: be305b54eaf2b2cfc7a7141c7c734605d44dc07d
   NidThirdPartyLogin: ed291a543cc60a433bcad522b6bf7d3126ad4fdc
-  NMapsGeometry: 53c573ead66466681cf123f99f698dc8071a4b83
-  NMapsMap: a5b909a31b6f3d27a670f6eb2ddc913c38975474
+  NMapsGeometry: 314c179fc1190f04dbc1ab4ce99cd5b7a48bba4a
+  NMapsMap: 1964e6f9073301ad3cbe3a12235ba36f6f6cd905
 
-PODFILE CHECKSUM: 8af4fcdb76c34b0296b3f0aca374875bde5addd1
+PODFILE CHECKSUM: ef4024ccf51b869dd9b0af7d4598d6aa850dd701
 
 COCOAPODS: 1.16.2

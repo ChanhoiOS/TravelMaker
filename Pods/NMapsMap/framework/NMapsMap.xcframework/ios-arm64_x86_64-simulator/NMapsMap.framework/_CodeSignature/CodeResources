@@ -6,19 +6,127 @@
 	<dict>
 		<key>Assets.car</key>
 		<data>
-		bryfupcpjQoFBeDdfyvK9cXVJ8M=
+		37O8YJeGPP5bGzR1T2xPPYpObgY=
 		</data>
 		<key>Base.lproj/Foundation.strings</key>
 		<data>
 		+N9505KrWDvzRoDmPQcmIcc8N04=
 		</data>
+		<key>Headers/NMCBuilder.h</key>
+		<data>
+		KViKUC1aNh8JA4EGdfM5eeTH8tU=
+		</data>
+		<key>Headers/NMCCluster.h</key>
+		<data>
+		MlbYQv80DYz1iVRjx68lMAqq9nQ=
+		</data>
+		<key>Headers/NMCClusterMarkerInfo.h</key>
+		<data>
+		v+CB1f8Yp9fONgs+XLZW8dOuFoQ=
+		</data>
+		<key>Headers/NMCClusterMarkerUpdater.h</key>
+		<data>
+		ijeIfZ4UvXk3SBPali7iuHTMEdk=
+		</data>
+		<key>Headers/NMCClusterer.h</key>
+		<data>
+		8SXVB1xBHL153dmg6ECHlpFfW78=
+		</data>
+		<key>Headers/NMCClustererUpdateCallback.h</key>
+		<data>
+		bm6WuPD+1a45e86xqikVNGU7m5o=
+		</data>
+		<key>Headers/NMCClusteringKey.h</key>
+		<data>
+		eFoZUptL7xO1Ii25Hgy4g/HK7EQ=
+		</data>
+		<key>Headers/NMCComplexBuilder.h</key>
+		<data>
+		yBTeLovUPsduegc6YAi3vI/kDo4=
+		</data>
+		<key>Headers/NMCDefaultClusterMarkerUpdater.h</key>
+		<data>
+		ZLvoM5QsSOR9KwVav+T1dq7qJ6Y=
+		</data>
+		<key>Headers/NMCDefaultDistanceStrategy.h</key>
+		<data>
+		kdxX7c3iXGJ0Fa5Ep6IJ+iFeNpE=
+		</data>
+		<key>Headers/NMCDefaultLeafMarkerUpdater.h</key>
+		<data>
+		uaUQ0gGNeLsKQkg2mz2NCoS+P1c=
+		</data>
+		<key>Headers/NMCDefaultMarkerManager.h</key>
+		<data>
+		EkEdunlh9laOljcLt/+qbjfuMMY=
+		</data>
+		<key>Headers/NMCDefaultPositioningStrategy.h</key>
+		<data>
+		h0kmjPxWPKnx+ISab3AOOSUsOmY=
+		</data>
+		<key>Headers/NMCDefaultTagMergeStrategy.h</key>
+		<data>
+		pAd8UYxlSL9QzZy6/HAbCf8MtLE=
+		</data>
+		<key>Headers/NMCDefaultThresholdStrategy.h</key>
+		<data>
+		V3CbqJLVdnzpkKe50Ow/kksO0JI=
+		</data>
+		<key>Headers/NMCDistanceStrategy.h</key>
+		<data>
+		IDBiHK4lal4V8o0/J/VwSh/JgC8=
+		</data>
+		<key>Headers/NMCLeaf.h</key>
+		<data>
+		4Jjaeo9J0hXJBUdZcmcVQ44R0vI=
+		</data>
+		<key>Headers/NMCLeafMarkerInfo.h</key>
+		<data>
+		jkX5fntd4Qu7i1kqfi8fzDaafNU=
+		</data>
+		<key>Headers/NMCLeafMarkerUpdater.h</key>
+		<data>
+		ZhUNFtPQ4H3rNjOT0Yi1Z0j/4g8=
+		</data>
+		<key>Headers/NMCMarkerInfo.h</key>
+		<data>
+		V0IV1OnE1iZd1KqU7aMkuWp3geQ=
+		</data>
+		<key>Headers/NMCMarkerManager.h</key>
+		<data>
+		BmTqdq96LKW5IgYa4ezcsq78cw8=
+		</data>
+		<key>Headers/NMCNode.h</key>
+		<data>
+		4LDWLvTzZ4OrHgPo7aFGQ22dJvY=
+		</data>
+		<key>Headers/NMCPositioningStrategy.h</key>
+		<data>
+		TdPwTZXFlwpMzhjwiE1L8ggDfWY=
+		</data>
+		<key>Headers/NMCTagMergeStrategy.h</key>
+		<data>
+		OIq+28mHeeqN7305zzvwB99rgvY=
+		</data>
+		<key>Headers/NMCThresholdStrategy.h</key>
+		<data>
+		lC5CQ/3FCny2Vr70HNA36t1o7OY=
+		</data>
 		<key>Headers/NMFArrowheadPath.h</key>
 		<data>
 		OjxrRKl3s2cikxn4B92Ab4yNUXU=
 		</data>
+		<key>Headers/NMFAttribution.h</key>
+		<data>
+		RrA1dvIAzWLsSUFK6dE+5mut+NQ=
+		</data>
+		<key>Headers/NMFAttributionChangeDelegate.h</key>
+		<data>
+		Za1UzzyMZtTH2S6k1/rCdF8HnnE=
+		</data>
 		<key>Headers/NMFAuthManager.h</key>
 		<data>
-		l5uR1eC2jzE6BFAD/3YmrhSH1bY=
+		gPmquv8PTuWKA7jmR7xyPIdA++I=
 		</data>
 		<key>Headers/NMFCameraCommon.h</key>
 		<data>
@@ -30,7 +138,7 @@
 		</data>
 		<key>Headers/NMFCameraUpdate.h</key>
 		<data>
-		xdTYwZAqw7UOAquZAAhZG2OGmjY=
+		8p+Z/7vPjl5L6boibgtwoKtXr6E=
 		</data>
 		<key>Headers/NMFCameraUpdateParams.h</key>
 		<data>
@@ -50,7 +158,7 @@
 		</data>
 		<key>Headers/NMFGeometry.h</key>
 		<data>
-		s/vUNd4ez5+n4k4Z9GRxwwQI6W8=
+		8Ca+1BDf5pa0yxiJgfrR1NtaBtw=
 		</data>
 		<key>Headers/NMFGroundOverlay.h</key>
 		<data>
@@ -78,7 +186,7 @@
 		</data>
 		<key>Headers/NMFIndoorView.h</key>
 		<data>
-		tqX0xhE+gE8/BQhLyseUlT4/m4w=
+		l/FQg+xjXRxY48mhaCwAGlYMAJw=
 		</data>
 		<key>Headers/NMFIndoorZone.h</key>
 		<data>
@@ -102,7 +210,7 @@
 		</data>
 		<key>Headers/NMFLocationOverlay.h</key>
 		<data>
-		94TFCkQN/uBLJTPRmVdAzYbb0EI=
+		jELrNsa08ywqPzJaV7Jw4NCR/ck=
 		</data>
 		<key>Headers/NMFMapView+IBAdditions.h</key>
 		<data>
@@ -110,7 +218,7 @@
 		</data>
 		<key>Headers/NMFMapView.h</key>
 		<data>
-		05nOpLj0RUnJPm5uRC42PlipIpI=
+		0Eqp/F9FU1KF32bPq6deJu35wVQ=
 		</data>
 		<key>Headers/NMFMapViewCameraDelegate.h</key>
 		<data>
@@ -120,17 +228,25 @@
 		<data>
 		uUQhHqlevszbM0L+wun97dPImog=
 		</data>
+		<key>Headers/NMFMapViewLoadDelegate.h</key>
+		<data>
+		xwwphLzaal6+/u0LATYCzQwcSIw=
+		</data>
 		<key>Headers/NMFMapViewOptionDelegate.h</key>
 		<data>
 		JZMVNfYO++SgkttWQ43lHAkLzpE=
 		</data>
+		<key>Headers/NMFMapViewRenderDelegate.h</key>
+		<data>
+		N8/oGvvZnaEfGZ2w+vpxt70f56I=
+		</data>
 		<key>Headers/NMFMapViewTouchDelegate.h</key>
 		<data>
-		WQqPdnksVe79e1jreDbg7gXRs4U=
+		fUjpl4G7IslJze9aaY6H7HDXsqc=
 		</data>
 		<key>Headers/NMFMarker.h</key>
 		<data>
-		gGGauuV4pwnEfEE2oPp0+X/I5as=
+		QEgVNMdQ3SxY6LjgMhTOqo+JJkI=
 		</data>
 		<key>Headers/NMFMarkerConstants.h</key>
 		<data>
@@ -158,7 +274,7 @@
 		</data>
 		<key>Headers/NMFOfflineStorage.h</key>
 		<data>
-		T76hfchLrzqPge1XXkdu7sq/4lA=
+		TxYkPwy027fNM988XXqVw3leLdc=
 		</data>
 		<key>Headers/NMFOverlay.h</key>
 		<data>
@@ -178,11 +294,11 @@
 		</data>
 		<key>Headers/NMFPickable.h</key>
 		<data>
-		aoj/Q64cJiEJcUeebv/4NFkY40U=
+		CpWB24eDCfW/ZocWyhgowyKDyCY=
 		</data>
 		<key>Headers/NMFPolygonOverlay.h</key>
 		<data>
-		8FL6W8gmnWWBQS0q1yZneygIe2U=
+		v4PY0YsFWioVKso9vuJCkojZGls=
 		</data>
 		<key>Headers/NMFPolylineOverlay.h</key>
 		<data>
@@ -198,7 +314,7 @@
 		</data>
 		<key>Headers/NMFScaleView.h</key>
 		<data>
-		241J5NSGXGMfRqvFNKITyySZT7Q=
+		h0FKBHGEhmgc8MXfM6by2+isHZk=
 		</data>
 		<key>Headers/NMFSymbol.h</key>
 		<data>
@@ -214,11 +330,11 @@
 		</data>
 		<key>Headers/NMFTypes.h</key>
 		<data>
-		n2a2EnAAlwS82695fZEQQd8jQc0=
+		IB+iVN6dC26T2EVdya84ywqlQL0=
 		</data>
 		<key>Headers/NMFUtils.h</key>
 		<data>
-		I/Kg9AEjCmnMFx55Qse2Br/Vqjc=
+		/MLvFwU4k//9+71mP0rrBDGdZK8=
 		</data>
 		<key>Headers/NMFZoomControlView.h</key>
 		<data>
@@ -226,7 +342,7 @@
 		</data>
 		<key>Headers/NMapsMap.h</key>
 		<data>
-		oZeRItRpNtRZ5Hil35GWkT78Lro=
+		8yKMrIwl+izQ71jcPEu+h5TJZQE=
 		</data>
 		<key>Headers/NSBundle+NMFAdditions.h</key>
 		<data>
@@ -234,7 +350,7 @@
 		</data>
 		<key>Info.plist</key>
 		<data>
-		LrIOQn/oPauNIZL4pBv6vqF9cEc=
+		P15V0F+9EP7s+PCH7o7vRjNGHV0=
 		</data>
 		<key>LICENSE</key>
 		<data>
@@ -242,51 +358,59 @@
 		</data>
 		<key>Modules/module.modulemap</key>
 		<data>
-		QEJS+8Bd4PAJRxrAowb+j8RaJK8=
+		DvXhyRK6kp+oM6v6BeKyGZkOHHw=
 		</data>
 		<key>NMFIndoorLevelPickerCell.nib/objects-11.0+.nib</key>
 		<data>
-		oVZGfo2+TbV158IbUv9mzOuWsjs=
+		SrTMbvf1mvm11ddvrJzCUmhNK0Y=
 		</data>
 		<key>NMFIndoorLevelPickerCell.nib/runtime.nib</key>
 		<data>
-		0WayNRzulR2SqJh6cjoaDeoWR2k=
+		0NZuudb4LtAmfLr25l+MQXpIgCI=
 		</data>
 		<key>NMFIndoorLevelPickerView.nib/objects-11.0+.nib</key>
 		<data>
-		01dcZwueSZhndu8ONG5/0wVctDA=
+		uMHOiY9oEC7DErZxsbDwovBgLpw=
 		</data>
 		<key>NMFIndoorLevelPickerView.nib/runtime.nib</key>
 		<data>
-		6CfR0fmHIjof0OeKN4e/zU/Cuvw=
+		l3L46GT/uexRzq1yS1lUGqQ0eaQ=
 		</data>
 		<key>NMFInfoWindowDefaultTextSource.nib</key>
 		<data>
-		kf48nx8x74XsIMncd37bcwpc5sw=
+		OfWQqft22YXYSZpgNMAiqJIN5Ps=
+		</data>
+		<key>NMFLogoView.nib</key>
+		<data>
+		A7MIjGKBEOvu6U/SuyQL10fOMrY=
 		</data>
 		<key>NMFNaverMapView.nib/objects-11.0+.nib</key>
 		<data>
-		AN38YAMH7POma56mA6aZ+qlI63U=
+		EtnSbtGQi3OS43291VAi/3mwbQ0=
 		</data>
 		<key>NMFNaverMapView.nib/runtime.nib</key>
 		<data>
-		BB9Zg12QhLUZz92gSbZL9YpgI0g=
+		cXJ4MqQLUTQyH8Le7TZi1q8GhKI=
 		</data>
 		<key>NMFScaleView.nib</key>
 		<data>
-		62fSEOsJGMKHzcg1qagv/yWcYHM=
+		2hWm1Zww13sCfh+Lzw78Y9lYtoc=
 		</data>
 		<key>NMFZoomControlView.nib</key>
 		<data>
-		To1C8k89pRnlZ8Cgq+UIydzpzwg=
+		/B2wGytywSadRIIGXRcoZcLlHck=
 		</data>
 		<key>NOTICE</key>
 		<data>
-		t/WoozCmep5AQwmmBNiS7k0lEQo=
+		67sFJW1LDxsofqcP6Y5E9gv93SA=
+		</data>
+		<key>PrivacyInfo.xcprivacy</key>
+		<data>
+		WUzlo9yuzUIablSaE8SOtJtaKcU=
 		</data>
 		<key>default.metallib</key>
 		<data>
-		LsRP40yfuZqmhP+b12vxfi3MXnw=
+		BleV+GQbs0SAQZCJijt9ZKmtM08=
 		</data>
 		<key>en.lproj/Foundation.strings</key>
 		<dict>
@@ -376,11 +500,11 @@
 		<dict>
 			<key>hash</key>
 			<data>
-			bryfupcpjQoFBeDdfyvK9cXVJ8M=
+			37O8YJeGPP5bGzR1T2xPPYpObgY=
 			</data>
 			<key>hash2</key>
 			<data>
-			1R32T8GkGj+uKOEGVkzZ9cB34DpO9EXBS+Oi3P4Vmg4=
+			yQxW5NThEO1t96Xy5SZ2XjxHO8ToAzY+cR8woZp+/ZE=
 			</data>
 		</dict>
 		<key>Base.lproj/Foundation.strings</key>
@@ -394,6 +518,281 @@
 			koLb/rTb5D9PMAuGs10dUC7u6dmNwOCfbHnr3us+m7U=
 			</data>
 		</dict>
+		<key>Headers/NMCBuilder.h</key>
+		<dict>
+			<key>hash</key>
+			<data>
+			KViKUC1aNh8JA4EGdfM5eeTH8tU=
+			</data>
+			<key>hash2</key>
+			<data>
+			uO4jZo29j8pSWUKrDXpd3S9sMGViCB0HtPkYfeDRT4U=
+			</data>
+		</dict>
+		<key>Headers/NMCCluster.h</key>
+		<dict>
+			<key>hash</key>
+			<data>
+			MlbYQv80DYz1iVRjx68lMAqq9nQ=
+			</data>
+			<key>hash2</key>
+			<data>
+			9heN+muZ8iCNzVY97qZnPAAJG6ehJd8tDs1iMq7db50=
+			</data>
+		</dict>
+		<key>Headers/NMCClusterMarkerInfo.h</key>
+		<dict>
+			<key>hash</key>
+			<data>
+			v+CB1f8Yp9fONgs+XLZW8dOuFoQ=
+			</data>
+			<key>hash2</key>
+			<data>
+			2ExKmmWrq73EIQxfhJJOJr4/ko+u0WNW6sNMGYe2CJk=
+			</data>
+		</dict>
+		<key>Headers/NMCClusterMarkerUpdater.h</key>
+		<dict>
+			<key>hash</key>
+			<data>
+			ijeIfZ4UvXk3SBPali7iuHTMEdk=
+			</data>
+			<key>hash2</key>
+			<data>
+			Va0RXLDopUMzr1jVTKcHE7SGwkieY3ZPiu9iSwcne5M=
+			</data>
+		</dict>
+		<key>Headers/NMCClusterer.h</key>
+		<dict>
+			<key>hash</key>
+			<data>
+			8SXVB1xBHL153dmg6ECHlpFfW78=
+			</data>
+			<key>hash2</key>
+			<data>
+			pgbIBOl5wVADeN8nsoAQb7ubBcrKGM1TGrzIIVrR8ic=
+			</data>
+		</dict>
+		<key>Headers/NMCClustererUpdateCallback.h</key>
+		<dict>
+			<key>hash</key>
+			<data>
+			bm6WuPD+1a45e86xqikVNGU7m5o=
+			</data>
+			<key>hash2</key>
+			<data>
+			ixEunvn01Z7srp/r0olNQdwV/h+ZAo0DoER4G6PvOE4=
+			</data>
+		</dict>
+		<key>Headers/NMCClusteringKey.h</key>
+		<dict>
+			<key>hash</key>
+			<data>
+			eFoZUptL7xO1Ii25Hgy4g/HK7EQ=
+			</data>
+			<key>hash2</key>
+			<data>
+			638bGSbr3s6g1v4MRaC74XjUJU+0Ht3jJ7r7+x+6jBc=
+			</data>
+		</dict>
+		<key>Headers/NMCComplexBuilder.h</key>
+		<dict>
+			<key>hash</key>
+			<data>
+			yBTeLovUPsduegc6YAi3vI/kDo4=
+			</data>
+			<key>hash2</key>
+			<data>
+			oU054c+OjVS24VD4ffS/GKRm242m2KPRJvoLWFShf6g=
+			</data>
+		</dict>
+		<key>Headers/NMCDefaultClusterMarkerUpdater.h</key>
+		<dict>
+			<key>hash</key>
+			<data>
+			ZLvoM5QsSOR9KwVav+T1dq7qJ6Y=
+			</data>
+			<key>hash2</key>
+			<data>
+			/mKEe7yOe4KUdpSBT59jmMMJcnqcC/AI3+Bb5XF5mNs=
+			</data>
+		</dict>
+		<key>Headers/NMCDefaultDistanceStrategy.h</key>
+		<dict>
+			<key>hash</key>
+			<data>
+			kdxX7c3iXGJ0Fa5Ep6IJ+iFeNpE=
+			</data>
+			<key>hash2</key>
+			<data>
+			VhDAIwn44sLGFs7Hwk8yyXrsL+mabiYDCUvMYFHrp7g=
+			</data>
+		</dict>
+		<key>Headers/NMCDefaultLeafMarkerUpdater.h</key>
+		<dict>
+			<key>hash</key>
+			<data>
+			uaUQ0gGNeLsKQkg2mz2NCoS+P1c=
+			</data>
+			<key>hash2</key>
+			<data>
+			WEqaLrGGGOhfDeVcldx3WBAUa3crvT9Z4T2dGw8Zk1Y=
+			</data>
+		</dict>
+		<key>Headers/NMCDefaultMarkerManager.h</key>
+		<dict>
+			<key>hash</key>
+			<data>
+			EkEdunlh9laOljcLt/+qbjfuMMY=
+			</data>
+			<key>hash2</key>
+			<data>
+			0OM8MH3ugqwKaF8zeba2/RVQaOv0WlavF73Av5qGClw=
+			</data>
+		</dict>
+		<key>Headers/NMCDefaultPositioningStrategy.h</key>
+		<dict>
+			<key>hash</key>
+			<data>
+			h0kmjPxWPKnx+ISab3AOOSUsOmY=
+			</data>
+			<key>hash2</key>
+			<data>
+			nixk+9FeblCjCaw+allH9LEqk8k2l/GPhhUmNMMO/HA=
+			</data>
+		</dict>
+		<key>Headers/NMCDefaultTagMergeStrategy.h</key>
+		<dict>
+			<key>hash</key>
+			<data>
+			pAd8UYxlSL9QzZy6/HAbCf8MtLE=
+			</data>
+			<key>hash2</key>
+			<data>
+			L52qPs8isduZqYknvw1XUAQ64S/zcTvees7ZI/EMiS8=
+			</data>
+		</dict>
+		<key>Headers/NMCDefaultThresholdStrategy.h</key>
+		<dict>
+			<key>hash</key>
+			<data>
+			V3CbqJLVdnzpkKe50Ow/kksO0JI=
+			</data>
+			<key>hash2</key>
+			<data>
+			8QeM8Nao0wBw1OrvcmVShNYndy0G3MJFs/N5n0kHZZc=
+			</data>
+		</dict>
+		<key>Headers/NMCDistanceStrategy.h</key>
+		<dict>
+			<key>hash</key>
+			<data>
+			IDBiHK4lal4V8o0/J/VwSh/JgC8=
+			</data>
+			<key>hash2</key>
+			<data>
+			TN0TrGppRutJwLfKzzDpuIj2sKCLCDA/2psJfXDfqbw=
+			</data>
+		</dict>
+		<key>Headers/NMCLeaf.h</key>
+		<dict>
+			<key>hash</key>
+			<data>
+			4Jjaeo9J0hXJBUdZcmcVQ44R0vI=
+			</data>
+			<key>hash2</key>
+			<data>
+			hMb22j+WsWuRaXwTiq5na1TrY+21B6QgWDJj1QP4hmM=
+			</data>
+		</dict>
+		<key>Headers/NMCLeafMarkerInfo.h</key>
+		<dict>
+			<key>hash</key>
+			<data>
+			jkX5fntd4Qu7i1kqfi8fzDaafNU=
+			</data>
+			<key>hash2</key>
+			<data>
+			xsUIoGZNFzEswZKT9+XtC/3Pi2BC8PSdDbcsLpKOl6k=
+			</data>
+		</dict>
+		<key>Headers/NMCLeafMarkerUpdater.h</key>
+		<dict>
+			<key>hash</key>
+			<data>
+			ZhUNFtPQ4H3rNjOT0Yi1Z0j/4g8=
+			</data>
+			<key>hash2</key>
+			<data>
+			dR3gSuikxKyxE4E79uGtxHuEaMb0uDIR2uB32W95x8o=
+			</data>
+		</dict>
+		<key>Headers/NMCMarkerInfo.h</key>
+		<dict>
+			<key>hash</key>
+			<data>
+			V0IV1OnE1iZd1KqU7aMkuWp3geQ=
+			</data>
+			<key>hash2</key>
+			<data>
+			jzC3xwQQlmxTPpk9geU2meyAEyzCSBEtE4zI32vvhDw=
+			</data>
+		</dict>
+		<key>Headers/NMCMarkerManager.h</key>
+		<dict>
+			<key>hash</key>
+			<data>
+			BmTqdq96LKW5IgYa4ezcsq78cw8=
+			</data>
+			<key>hash2</key>
+			<data>
+			IS/3nPHevrUNjlmvLpknmJn62PfH+4RpiAWsC0V3y+o=
+			</data>
+		</dict>
+		<key>Headers/NMCNode.h</key>
+		<dict>
+			<key>hash</key>
+			<data>
+			4LDWLvTzZ4OrHgPo7aFGQ22dJvY=
+			</data>
+			<key>hash2</key>
+			<data>
+			DbH0od6FB/fKUkO5sL6utCLRodKPQnMcyc781oXIZTY=
+			</data>
+		</dict>
+		<key>Headers/NMCPositioningStrategy.h</key>
+		<dict>
+			<key>hash</key>
+			<data>
+			TdPwTZXFlwpMzhjwiE1L8ggDfWY=
+			</data>
+			<key>hash2</key>
+			<data>
+			DYxwhIA2DgOn6ZlYrw5REnY+9l4L7D2KljbHRdVNMBc=
+			</data>
+		</dict>
+		<key>Headers/NMCTagMergeStrategy.h</key>
+		<dict>
+			<key>hash</key>
+			<data>
+			OIq+28mHeeqN7305zzvwB99rgvY=
+			</data>
+			<key>hash2</key>
+			<data>
+			FdZ//DVkOLZEf4xIBhHrlzMsDBXjyoho0cLbj8U756E=
+			</data>
+		</dict>
+		<key>Headers/NMCThresholdStrategy.h</key>
+		<dict>
+			<key>hash</key>
+			<data>
+			lC5CQ/3FCny2Vr70HNA36t1o7OY=
+			</data>
+			<key>hash2</key>
+			<data>
+			mEq8C8LpmTy/dlAvzKYxZZCaq1J8M2Rzo4LFIciP4fY=
+			</data>
+		</dict>
 		<key>Headers/NMFArrowheadPath.h</key>
 		<dict>
 			<key>hash</key>
@@ -405,15 +804,37 @@
 			4dguIrkAFwy9B4YzPtYziscWGuL8x/pw8wj+pLhJ9Vg=
 			</data>
 		</dict>
+		<key>Headers/NMFAttribution.h</key>
+		<dict>
+			<key>hash</key>
+			<data>
+			RrA1dvIAzWLsSUFK6dE+5mut+NQ=
+			</data>
+			<key>hash2</key>
+			<data>
+			lmXwFjVngcTgW7XFeRSesHxFq8WfIytcW63XJ+sbflo=
+			</data>
+		</dict>
+		<key>Headers/NMFAttributionChangeDelegate.h</key>
+		<dict>
+			<key>hash</key>
+			<data>
+			Za1UzzyMZtTH2S6k1/rCdF8HnnE=
+			</data>
+			<key>hash2</key>
+			<data>
+			mh9faWtK/HnrCch9UrvBrjZz/Ssr/pfmtlVrRImYQwg=
+			</data>
+		</dict>
 		<key>Headers/NMFAuthManager.h</key>
 		<dict>
 			<key>hash</key>
 			<data>
-			l5uR1eC2jzE6BFAD/3YmrhSH1bY=
+			gPmquv8PTuWKA7jmR7xyPIdA++I=
 			</data>
 			<key>hash2</key>
 			<data>
-			JlZ3xeKR8iOZUl00vGrk3YWYKuXZcdFgv2YxXG7aB04=
+			cMFRzGKlscLAq4F7eTYJusCCdeao1ogpvNOCyT9C3II=
 			</data>
 		</dict>
 		<key>Headers/NMFCameraCommon.h</key>
@@ -442,11 +863,11 @@
 		<dict>
 			<key>hash</key>
 			<data>
-			xdTYwZAqw7UOAquZAAhZG2OGmjY=
+			8p+Z/7vPjl5L6boibgtwoKtXr6E=
 			</data>
 			<key>hash2</key>
 			<data>
-			QSYB0/qg5xn8Uq2VuVUqp6HOTXl49KvnnXa97iifIvY=
+			5PiQn+NJe/LKzjJihCGwujipPbAbrJjoiFGbuh5ftOI=
 			</data>
 		</dict>
 		<key>Headers/NMFCameraUpdateParams.h</key>
@@ -497,11 +918,11 @@
 		<dict>
 			<key>hash</key>
 			<data>
-			s/vUNd4ez5+n4k4Z9GRxwwQI6W8=
+			8Ca+1BDf5pa0yxiJgfrR1NtaBtw=
 			</data>
 			<key>hash2</key>
 			<data>
-			TpKhHj3OoNWkgMrxMY6GgUBnhUSkjnCC2y2bTXpn84s=
+			ewlC+YmxHQ/+OblpC/0aZDdHmOsaLjrS+C2xRZH+hOA=
 			</data>
 		</dict>
 		<key>Headers/NMFGroundOverlay.h</key>
@@ -574,11 +995,11 @@
 		<dict>
 			<key>hash</key>
 			<data>
-			tqX0xhE+gE8/BQhLyseUlT4/m4w=
+			l/FQg+xjXRxY48mhaCwAGlYMAJw=
 			</data>
 			<key>hash2</key>
 			<data>
-			aE6VTVzxK9O8X41FfodgEh0pF0Q4nXtWcrofZCrioLY=
+			1HLcMrS9Bckh2hHRx1FyYo0jLelrPoTj6iUE+qZYcdY=
 			</data>
 		</dict>
 		<key>Headers/NMFIndoorZone.h</key>
@@ -640,11 +1061,11 @@
 		<dict>
 			<key>hash</key>
 			<data>
-			94TFCkQN/uBLJTPRmVdAzYbb0EI=
+			jELrNsa08ywqPzJaV7Jw4NCR/ck=
 			</data>
 			<key>hash2</key>
 			<data>
-			7tblZIt50lswPG/FBkKFZjZ7S4EGdeyEsWlLGR+9Ob4=
+			23HonyjG5t/WifyLWJcrWJSbpcTTyQRNk9P9V1LlBhY=
 			</data>
 		</dict>
 		<key>Headers/NMFMapView+IBAdditions.h</key>
@@ -662,11 +1083,11 @@
 		<dict>
 			<key>hash</key>
 			<data>
-			05nOpLj0RUnJPm5uRC42PlipIpI=
+			0Eqp/F9FU1KF32bPq6deJu35wVQ=
 			</data>
 			<key>hash2</key>
 			<data>
-			Vvhve3iTesWFRt0mB92xjnLAzrjMJ0HeSQkx8spV1vg=
+			0l1CDExifaNPPEOQTj2IGOKMHinh3nRTZq8AHeEmnU8=
 			</data>
 		</dict>
 		<key>Headers/NMFMapViewCameraDelegate.h</key>
@@ -691,6 +1112,17 @@
 			dTpTjS9d4o98kR10oGcKdd92ty99+GujOdRN/6rV8RI=
 			</data>
 		</dict>
+		<key>Headers/NMFMapViewLoadDelegate.h</key>
+		<dict>
+			<key>hash</key>
+			<data>
+			xwwphLzaal6+/u0LATYCzQwcSIw=
+			</data>
+			<key>hash2</key>
+			<data>
+			xtI5ZrUoZ8mM1ay4eFPjXRVSlVtcydIMHVgClifj7nI=
+			</data>
+		</dict>
 		<key>Headers/NMFMapViewOptionDelegate.h</key>
 		<dict>
 			<key>hash</key>
@@ -702,26 +1134,37 @@
 			QA6GGPnRxA3rY0wAMP7YN+oxmtPKZwjaJLwX5YO/FdY=
 			</data>
 		</dict>
+		<key>Headers/NMFMapViewRenderDelegate.h</key>
+		<dict>
+			<key>hash</key>
+			<data>
+			N8/oGvvZnaEfGZ2w+vpxt70f56I=
+			</data>
+			<key>hash2</key>
+			<data>
+			R8XFFumdSkXUEmDVAyk2z8NLOM+UJIa56aRJGp+f1fc=
+			</data>
+		</dict>
 		<key>Headers/NMFMapViewTouchDelegate.h</key>
 		<dict>
 			<key>hash</key>
 			<data>
-			WQqPdnksVe79e1jreDbg7gXRs4U=
+			fUjpl4G7IslJze9aaY6H7HDXsqc=
 			</data>
 			<key>hash2</key>
 			<data>
-			MElHVPERfFGdHqMZ3Mxs/1gsO1ulHAi0etOcyMpsrlw=
+			xzWkLmeURR4hloNRFHSRS+hOEWvRSqrITyBlfgnVCws=
 			</data>
 		</dict>
 		<key>Headers/NMFMarker.h</key>
 		<dict>
 			<key>hash</key>
 			<data>
-			gGGauuV4pwnEfEE2oPp0+X/I5as=
+			QEgVNMdQ3SxY6LjgMhTOqo+JJkI=
 			</data>
 			<key>hash2</key>
 			<data>
-			HBraqtY7CjQlg4cHsF5KcMDkm6/Ffp8Vsa+t4G5XY/Y=
+			bDm4p65432GwKz5bMWtX/yJGsGqaLubIpmIOEAE78dk=
 			</data>
 		</dict>
 		<key>Headers/NMFMarkerConstants.h</key>
@@ -794,11 +1237,11 @@
 		<dict>
 			<key>hash</key>
 			<data>
-			T76hfchLrzqPge1XXkdu7sq/4lA=
+			TxYkPwy027fNM988XXqVw3leLdc=
 			</data>
 			<key>hash2</key>
 			<data>
-			+khQhD/kWU/0KvRKIRvDGntZuLhG5/7+gp5KGuS+WOY=
+			n6y48P2mTxkiBwC8PAFA20ok4O/GxGBy9EdLMF6WnXk=
 			</data>
 		</dict>
 		<key>Headers/NMFOverlay.h</key>
@@ -849,22 +1292,22 @@
 		<dict>
 			<key>hash</key>
 			<data>
-			aoj/Q64cJiEJcUeebv/4NFkY40U=
+			CpWB24eDCfW/ZocWyhgowyKDyCY=
 			</data>
 			<key>hash2</key>
 			<data>
-			jkEI6AZFeAX++J2VQj920WSZd5qL8rn5lTj6CZ83+wg=
+			ivr5frtblY2ylymKAvFEkDsijeVCAJIzwbTA7aGGhcc=
 			</data>
 		</dict>
 		<key>Headers/NMFPolygonOverlay.h</key>
 		<dict>
 			<key>hash</key>
 			<data>
-			8FL6W8gmnWWBQS0q1yZneygIe2U=
+			v4PY0YsFWioVKso9vuJCkojZGls=
 			</data>
 			<key>hash2</key>
 			<data>
-			gwmlUsmrpU0l9I84gZjJRulqBBaEeMKkPAXRg4rPxN0=
+			isJJRWdj1yrj9DnEAlBdnh41CQBw+1uTnMM7F2vwxRo=
 			</data>
 		</dict>
 		<key>Headers/NMFPolylineOverlay.h</key>
@@ -904,11 +1347,11 @@
 		<dict>
 			<key>hash</key>
 			<data>
-			241J5NSGXGMfRqvFNKITyySZT7Q=
+			h0FKBHGEhmgc8MXfM6by2+isHZk=
 			</data>
 			<key>hash2</key>
 			<data>
-			c9iFwG50FHm7L+F8/Ce3EHWnUt7Ojx5AvZKjlRFueyM=
+			0KEVaw02s/ASIzBCZ8P9jLfFUiSODJDphorG+9bLIZ4=
 			</data>
 		</dict>
 		<key>Headers/NMFSymbol.h</key>
@@ -948,22 +1391,22 @@
 		<dict>
 			<key>hash</key>
 			<data>
-			n2a2EnAAlwS82695fZEQQd8jQc0=
+			IB+iVN6dC26T2EVdya84ywqlQL0=
 			</data>
 			<key>hash2</key>
 			<data>
-			gbm5T2Q6SQTYRMP/T+guiSjCIDt7e6HW7IW1E3I4ahg=
+			QDj0OZ518tpPxLhlwhyD9jY4WDoUVij0tX5YkYiVRhA=
 			</data>
 		</dict>
 		<key>Headers/NMFUtils.h</key>
 		<dict>
 			<key>hash</key>
 			<data>
-			I/Kg9AEjCmnMFx55Qse2Br/Vqjc=
+			/MLvFwU4k//9+71mP0rrBDGdZK8=
 			</data>
 			<key>hash2</key>
 			<data>
-			gsnlbKnuxlK4805Bcg3mTb8nvQTaCVdJfSXHKV9E30k=
+			Yl4ciInHoCej92Qjd5ISaa/pVnspDl/0r6Zi2OAynl4=
 			</data>
 		</dict>
 		<key>Headers/NMFZoomControlView.h</key>
@@ -981,11 +1424,11 @@
 		<dict>
 			<key>hash</key>
 			<data>
-			oZeRItRpNtRZ5Hil35GWkT78Lro=
+			8yKMrIwl+izQ71jcPEu+h5TJZQE=
 			</data>
 			<key>hash2</key>
 			<data>
-			Wu0IkNv16CKSXU3702oL9A/Tb/mef2pK8pHHL7u5gO0=
+			vd7UnCW4GZSd12GYQDk1CopVacksH2C6JMUFyJKzGVA=
 			</data>
 		</dict>
 		<key>Headers/NSBundle+NMFAdditions.h</key>
@@ -1014,132 +1457,154 @@
 		<dict>
 			<key>hash</key>
 			<data>
-			QEJS+8Bd4PAJRxrAowb+j8RaJK8=
+			DvXhyRK6kp+oM6v6BeKyGZkOHHw=
 			</data>
 			<key>hash2</key>
 			<data>
-			y5YtqHlmaOlIO88QYJmBaK7YTeZLnWntqQ6hJ3CTZRg=
+			6n5usJ4xU1rrOnPymfNm8DApTIWHDAFzXsqrh8ShtnE=
 			</data>
 		</dict>
 		<key>NMFIndoorLevelPickerCell.nib/objects-11.0+.nib</key>
 		<dict>
 			<key>hash</key>
 			<data>
-			oVZGfo2+TbV158IbUv9mzOuWsjs=
+			SrTMbvf1mvm11ddvrJzCUmhNK0Y=
 			</data>
 			<key>hash2</key>
 			<data>
-			tLf8uLdLF1xzymhVK6ekJbR60JY/O+Yb7Ew9Y+Na7UA=
+			vu5SIJmYtFdJhIoYN9Fyo1PE/t7PVeT6EGCTrmfq5dQ=
 			</data>
 		</dict>
 		<key>NMFIndoorLevelPickerCell.nib/runtime.nib</key>
 		<dict>
 			<key>hash</key>
 			<data>
-			0WayNRzulR2SqJh6cjoaDeoWR2k=
+			0NZuudb4LtAmfLr25l+MQXpIgCI=
 			</data>
 			<key>hash2</key>
 			<data>
-			nqmkvkWn4Jz2/PQd6vXOsjY41AfT/jPT16N/dXZctQ4=
+			O9dsJ8BDgmEuoZPGN5oy11RxfSb4b5i1Qw7dB9l1mLo=
 			</data>
 		</dict>
 		<key>NMFIndoorLevelPickerView.nib/objects-11.0+.nib</key>
 		<dict>
 			<key>hash</key>
 			<data>
-			01dcZwueSZhndu8ONG5/0wVctDA=
+			uMHOiY9oEC7DErZxsbDwovBgLpw=
 			</data>
 			<key>hash2</key>
 			<data>
-			xSueANypMXNCEqf7f5ZOPpWipi9fR2lZjNRSIatjgsI=
+			B7T8KtoSYpCXyb6DgOz8DjZ227zHOo3YiIuWNdUYgbo=
 			</data>
 		</dict>
 		<key>NMFIndoorLevelPickerView.nib/runtime.nib</key>
 		<dict>
 			<key>hash</key>
 			<data>
-			6CfR0fmHIjof0OeKN4e/zU/Cuvw=
+			l3L46GT/uexRzq1yS1lUGqQ0eaQ=
 			</data>
 			<key>hash2</key>
 			<data>
-			q9plaKuTr+3E+tKBfLZfVgWVA3fPRhzHiX7rpljZI1c=
+			g6BaKNp+qQWXpCM2YlL+yr7q6ZIba3d1o3mZgzWqBS8=
 			</data>
 		</dict>
 		<key>NMFInfoWindowDefaultTextSource.nib</key>
 		<dict>
 			<key>hash</key>
 			<data>
-			kf48nx8x74XsIMncd37bcwpc5sw=
+			OfWQqft22YXYSZpgNMAiqJIN5Ps=
 			</data>
 			<key>hash2</key>
 			<data>
-			p9RpKLoGbrp560/D4EM2cpE+n4Zu0Oe0rWH3jrESWBA=
+			U2He/sJJ+j7JV+qFnP+zYzficZ2NJ/IwhYTP6fqyIcU=
+			</data>
+		</dict>
+		<key>NMFLogoView.nib</key>
+		<dict>
+			<key>hash</key>
+			<data>
+			A7MIjGKBEOvu6U/SuyQL10fOMrY=
+			</data>
+			<key>hash2</key>
+			<data>
+			CElrv/5ssvQfgvfVH5C2W5o8KCQ7HbTn+swofBluOcg=
 			</data>
 		</dict>
 		<key>NMFNaverMapView.nib/objects-11.0+.nib</key>
 		<dict>
 			<key>hash</key>
 			<data>
-			AN38YAMH7POma56mA6aZ+qlI63U=
+			EtnSbtGQi3OS43291VAi/3mwbQ0=
 			</data>
 			<key>hash2</key>
 			<data>
-			6WBknZP9A8C9kchJqFwnrLImP4OXhxso1qsM+EZAgLc=
+			pvoPDUp0exvmJpoDGSZI9kbHd44CB0fiJd/4/rZqmsA=
 			</data>
 		</dict>
 		<key>NMFNaverMapView.nib/runtime.nib</key>
 		<dict>
 			<key>hash</key>
 			<data>
-			BB9Zg12QhLUZz92gSbZL9YpgI0g=
+			cXJ4MqQLUTQyH8Le7TZi1q8GhKI=
 			</data>
 			<key>hash2</key>
 			<data>
-			G5iM3JiKVJqc+n4BV1Mw+LHv/odYktvsZda2RA8IhdE=
+			aPv90vCGFs8YEHL3q0g4G0W3Cbo7oNiI6HtehwOFTh0=
 			</data>
 		</dict>
 		<key>NMFScaleView.nib</key>
 		<dict>
 			<key>hash</key>
 			<data>
-			62fSEOsJGMKHzcg1qagv/yWcYHM=
+			2hWm1Zww13sCfh+Lzw78Y9lYtoc=
 			</data>
 			<key>hash2</key>
 			<data>
-			dzghrsSGk3CkczQaQUmJh0/HXjfnyspixINfUzk/rjo=
+			MbfLCqZjHYm6YusIbyK2gE+yo32tGudPK16Fifu757w=
 			</data>
 		</dict>
 		<key>NMFZoomControlView.nib</key>
 		<dict>
 			<key>hash</key>
 			<data>
-			To1C8k89pRnlZ8Cgq+UIydzpzwg=
+			/B2wGytywSadRIIGXRcoZcLlHck=
 			</data>
 			<key>hash2</key>
 			<data>
-			ih8u9iGZ0+D4v5QjPyF4fYFdWgGbekdhhPIXJRxRDDo=
+			MsaTtWfLgxM8AKM7506elbyWWhj8eN4BbB9QepA8CeM=
 			</data>
 		</dict>
 		<key>NOTICE</key>
 		<dict>
 			<key>hash</key>
 			<data>
-			t/WoozCmep5AQwmmBNiS7k0lEQo=
+			67sFJW1LDxsofqcP6Y5E9gv93SA=
 			</data>
 			<key>hash2</key>
 			<data>
-			Um25y8Rj2Tscm7X0kDhjXPCZXHKsE0eupciNFuKMrfk=
+			KuQaxf6soaLfEq4hJMQnVC+2cdIDRndA3mi1KALLmLA=
+			</data>
+		</dict>
+		<key>PrivacyInfo.xcprivacy</key>
+		<dict>
+			<key>hash</key>
+			<data>
+			WUzlo9yuzUIablSaE8SOtJtaKcU=
+			</data>
+			<key>hash2</key>
+			<data>
+			9RwclF8BBGjUbLk7FGdCT/g4e10tnOoOXZo2NUvebpg=
 			</data>
 		</dict>
 		<key>default.metallib</key>
 		<dict>
 			<key>hash</key>
 			<data>
-			LsRP40yfuZqmhP+b12vxfi3MXnw=
+			BleV+GQbs0SAQZCJijt9ZKmtM08=
 			</data>
 			<key>hash2</key>
 			<data>
-			LDLfqgezyc1rQUQw9V7mqlDeR56jVf+kb4quhdUiFKs=
+			aHMhKe5zQUtji/5GjP090pE25YazoHFXi7sdam4+q0s=
 			</data>
 		</dict>
 		<key>en.lproj/Foundation.strings</key>

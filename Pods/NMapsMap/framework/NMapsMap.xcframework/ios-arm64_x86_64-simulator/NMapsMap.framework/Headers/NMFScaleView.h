@@ -24,6 +24,13 @@ NMF_EXPORT
  */
 @property (nonatomic, weak, nullable) IBOutlet NSLayoutConstraint *scaleBarWidthConstraint;
 
+/**
+ 오른쪽 정렬이 활성화되어 있는지 여부. 활성화되면 오른쪽에 0이, 왼쪽에 축척이 표시됩니다.
+ 
+ 기본값은 `NO`입니다.
+ */
+@property (nonatomic, assign) BOOL rightToLeftEnabled;
+
 @end
 
 NS_ASSUME_NONNULL_END
